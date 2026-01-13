@@ -1,0 +1,22 @@
+{
+  "name": "prodesk-it-landing",
+  "version": "3.0.0",
+  "description": "Professional landing page for Prodesk IT Digital Marketing Agency",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/css/input.css -o ./dist/css/output.css --watch",
+    "build": "tailwindcss -i ./src/css/input.css -o ./dist/css/output.css --minify",
+    "build:html": "node scripts/build-html.js"
+  },
+  "keywords": [
+    "landing-page",
+    "tailwind",
+    "digital-agency"
+  ],
+  "author": "Prodesk IT",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8.4.35",
+    "autoprefixer": "^10.4.18"
+  }
+}
