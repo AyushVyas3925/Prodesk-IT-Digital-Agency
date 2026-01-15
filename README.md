@@ -5,6 +5,8 @@ A professional, production-ready landing page built with **Vanilla CSS and JavaS
 ## 🚀 Project Overview
 
 This is a professional implementation of a landing page for Prodesk IT Digital Marketing Agency. The project uses modern CSS with CSS Variables, vanilla JavaScript, and is optimized for Lighthouse 100/100 scores.
+## 🔗Project link
+LINK:-   https://prodesk-it-digital-agency.netlify.app/
 
 ### Key Features
 
