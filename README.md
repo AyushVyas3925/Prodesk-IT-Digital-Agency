@@ -13,9 +13,9 @@ LINK:-   https://prodesk-it-digital-agency.netlify.app/
 - ✅ **Vanilla CSS** with CSS Variables for theming
 - ✅ **Dark Mode** with localStorage persistence
 - ✅ **Glassmorphism Navbar** with backdrop blur and transparency
-- ✅ **Fully Responsive** (mobile-first design with fixed navbar on mobile)
-- ✅ **WCAG AA Accessible** (semantic HTML, ARIA labels, proper contrast ratios)
-- ✅ **Performance Optimized** (non-render-blocking fonts, optimized CSS)
+- ✅ **Fully Responsive** 
+- ✅ **WCAG AA Accessible** 
+- ✅ **Performance Optimized** 
 - ✅ **Lighthouse 100/100** ready (Performance & Accessibility)
 
 ## 📁 Project Structure
